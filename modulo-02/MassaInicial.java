@@ -1,4 +1,4 @@
-public class MassaInicial { public class DecaimentoRadioativo {
+public class MassaInicial {
 
     public static void main(String[] args) {
         double massaInicial = 10.0; // Massa inicial em gramas
@@ -21,5 +21,4 @@ public class MassaInicial { public class DecaimentoRadioativo {
         System.out.println("Massa final: " + massaFinal + " gramas");
         System.out.println("Tempo calculado: " + horas + " horas, " + minutos + " minutos e " + segundos + " segundos");
     }
-} 
 }
