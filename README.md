@@ -1,4 +1,11 @@
-# Java: exercícios da faculdade
+<div align="center">
+
+# ☕ Java: exercícios da faculdade
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Licença](https://img.shields.io/badge/licença-MIT-blue?style=flat-square)
+
+</div>
 
 Exercícios de lógica de programação em Java, organizados por módulo da disciplina, do básico (laços e condicionais) até um jogo final.
 
@@ -19,3 +26,11 @@ cd trabalho-final
 javac OJogoDoPalpitão.java
 java OJogoDoPalpitão
 ```
+
+---
+
+<div align="center">
+
+Feito por **[Heleonora Machado](https://github.com/HMach4do)**
+
+</div>
