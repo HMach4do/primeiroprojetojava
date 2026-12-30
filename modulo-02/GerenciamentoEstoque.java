@@ -11,7 +11,7 @@ import java.util.Scanner;
         // Função para consultar a quantidade de um produto específico
         public static int consultarQuantidade(String[] produtos, int[] quantidades, String nome) {
             for (int i = 0; i < produtos.length; i++) {
-                if (produtos[i].equals(nome)) {
+                if (nome.equals(produtos[i])) {
                     return quantidades[i];
                 }
             }
@@ -21,7 +21,7 @@ import java.util.Scanner;
         // Função para atualizar o estoque de um produto
         public static void atualizarEstoque(String[] produtos, int[] quantidades, String nome, int quantidade) {
             for (int i = 0; i < produtos.length; i++) {
-                if (produtos[i].equals(nome)) {
+                if (nome.equals(produtos[i])) {
                     quantidades[i] += quantidade;
                     return;
                 }
@@ -33,8 +33,8 @@ import java.util.Scanner;
             Scanner scanner = new Scanner(System.in);
     
             // Arrays para armazenar os nomes dos produtos e suas quantidades
-            String[] produtos = new String;
-            int[] quantidades = new int;
+            String[] produtos = new String[100];
+            int[] quantidades = new int[100];
             int numProdutos = 0;
     
             while (true) {
