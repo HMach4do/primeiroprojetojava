@@ -50,7 +50,7 @@ public class VotacaoFuncionarioDoMes {
 
         // Encontrar o vencedor
         String vencedor = encontrarVencedor(votos, funcionarios);
-        int votosVencedor = votos;
+        int votosVencedor = 0;
         for (int i = 0; i < funcionarios.length; i++) {
             if (funcionarios[i].equals(vencedor)) {
                 votosVencedor = votos[i];
