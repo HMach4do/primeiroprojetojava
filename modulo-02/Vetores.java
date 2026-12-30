@@ -1,4 +1,4 @@
-public class LetraA { public class Vetores {
+public class Vetores {
 
     // Função para calcular a soma dos elementos de um vetor
     public static int soma(int[] vetor) {
@@ -54,7 +54,7 @@ public class LetraA { public class Vetores {
 
         // Calcula a soma do vetor de somas, a média do vetor de médias e o produto do vetor de produtos
         int somaTotal = soma(somas);
-        double mediaTotal = media(new int[]{(int) medias, (int) medias, (int) medias});
+        double mediaTotal = (medias[0] + medias[1] + medias[2]) / medias.length;
         int produtoTotal = produto(produtos);
 
         // Exibe os resultados finais
@@ -62,5 +62,4 @@ public class LetraA { public class Vetores {
         System.out.println("Média total das médias: " + mediaTotal);
         System.out.println("Produto total dos produtos: " + produtoTotal);
     }
-} 
 }
